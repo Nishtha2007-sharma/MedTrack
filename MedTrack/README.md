@@ -22,6 +22,17 @@ A PostgreSQL-first DBMS capstone based on the uploaded PunchPay project's phase-
 
 > Run scripts 1–4 before the demo queries/tests. Scripts are designed to be re-runnable for a clean rebuild; seed data uses fixed IDs and upserts.
 
+## Prerequisites
+
+Before setting up MedTrack, ensure the following are installed:
+
+- PostgreSQL 14 or later
+- pgAdmin 4 (recommended for database visualization)
+- Python 3.10 or later (required only for the optional CLI)
+- psycopg2-binary (for Python–PostgreSQL connectivity)
+
+Make sure your PostgreSQL server is running and that you have the necessary database creation and access permissions.
+
 ## Command-line setup (Linux/macOS/Git Bash)
 ```bash
 createdb medtrack
